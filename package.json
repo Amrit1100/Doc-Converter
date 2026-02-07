@@ -1,0 +1,16 @@
+{
+  "name": "doc-converter",
+  "version": "1.0.0",
+  "description": "A website for all document modifications",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Amrit",
+  "license": "ISC",
+  "dependencies": {
+    "express.js": "^1.0.0",
+    "multer": "^2.0.2",
+    "pdf-lib": "^1.17.1"
+  }
+}

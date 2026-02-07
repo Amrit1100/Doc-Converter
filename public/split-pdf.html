@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merge PDFs | Doc Converter</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f9fafb;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Navbar */
+    nav {
+      background: #1e293b;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      flex-wrap: wrap;
+    }
+    nav .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #38bdf8;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #38bdf8;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 50px 20px 30px;
+    }
+    .hero h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    /* Merge Tool Container */
+    .merge-container {
+      max-width: 700px;
+      background: #fff;
+      margin: 30px auto;
+      padding: 40px 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .merge-container h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .file-upload {
+      border: 2px dashed #38bdf8;
+      padding: 40px 20px;
+      border-radius: 12px;
+      cursor: pointer;
+      margin-bottom: 20px;
+      transition: background 0.3s ease;
+    }
+
+    .file-upload:hover {
+      background: #e0f2fe;
+    }
+
+    .file-upload i {
+      font-size: 2rem;
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    .file-upload p {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    .merge-btn {
+      padding: 12px 25px;
+      background: #38bdf8;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .merge-btn:hover {
+      background: #0ea5e9;
+      transform: translateY(-2px);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+      }
+      .merge-container {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Doc Converter</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#">About us</a></li>
+      <li><a href="#">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="signup.html">Signup</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Merge PDF Files</h1>
+    <p>Split one Pdf into multiple pdf's</p>
+  </section>
+
+  <!-- Merge Tool -->
+  <div class="merge-container">
+    <div class="file-upload" onclick="document.getElementById('fileInput').click()">
+      <i class="fas fa-file-upload"></i>
+      <p>Click to upload PDF or drag & drop here</p>
+      <input type="file" id="fileInput" accept=".pdf" style="display:none;">
+    </div>
+    <button class="merge-btn">Split Now</button>
+  </div>
+
+</body>
+</html>
